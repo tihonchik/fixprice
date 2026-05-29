@@ -1,0 +1,184 @@
+{
+    "phone": "375255038266",
+    "firstName": "Мария",
+    "lastName": "Листратенко",
+    "card": "245429857",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+    "cookies": [
+        {
+            "name": "i18n_redirected",
+            "value": "ru",
+            "domain": "fix-price.by",
+            "path": "/",
+            "expires": 1811612732,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_cfuvid",
+            "value": "VKGQs3yHByOSfnNxJPYAmlU.HNEXxBdgbMABk2dgQJ0-1780076655.5288465-1.0.1.1-7SDIEWZrao.2BWGfPuK_m4oxIHdFEyZwOn6iNdwLH6g",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "locality",
+            "value": "%7B%22city%22%3A%22%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%22%2C%22cityId%22%3A14%2C%22longitude%22%3A27.561831%2C%22latitude%22%3A53.902284%2C%22prefix%22%3A%22%D0%B3%22%7D",
+            "domain": "fix-price.by",
+            "path": "/",
+            "expires": 1782755057.588127,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "cf_clearance",
+            "value": "3irwEJ27Id6JWTpoQh1k7ptwaykwqvaLKRBuLSetd8Y-1780076657-1.2.1.1-jWq34HU19QWbmHAkTVDwG04PTsml6DZTta_JltnbrDCo.akEikCHki2rrDq_IPIEzW_uKvQyUGdWLu4cgYCaJ2_zq6QzVW.PS6aJ9noUgmppUZxwG5HVzydmd.9WPtfLzRluNrkqQ2LME4RNKgYmRF_pVznhaO01ad0k5beaqtIQE7ru8UgAb5Sk950oPys_paYQt_T4SkC1YrMezgTBOJGdSGUxAiC67WCarIVA5IBDLcUHqwXD_s6FQewfi79KP9to2V9D0hgUNSpY5KPD8KGLIx_zI4CY2.QhyVuGmD7Bk6FUjdst92v86gGulCDynm35IV4rrhl1g5Vt.aJv2w",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1811612657.590442,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "None",
+            "partitionKey": "https://fix-price.by",
+            "_crHasCrossSiteAncestor": false
+        },
+        {
+            "name": "sigma_experiments",
+            "value": "%7B%22cartprodrb_yKdq73Fe%22%3A%7B%22value%22%3Anull%2C%22date%22%3A%222026-05-29%22%7D%7D",
+            "domain": "fix-price.by",
+            "path": "/",
+            "expires": 1787852733.000399,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Strict"
+        },
+        {
+            "name": "token",
+            "value": "RElnU2RlV0cxalZyZ1crSU1oOVhzdz09OjpwUEtaMzFPRnZPbGNwbGh2bE4yaXFRPT0%3D%3A2b2dba91b448f0cefa753dcb7fb1577a",
+            "domain": "fix-price.by",
+            "path": "/",
+            "expires": 1811180733.024877,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "cookieConfig",
+            "value": "%7B%22advertising%22%3A%5B%22Yandex%22%2C%22Google%22%2C%22MyTracker%22%5D%2C%22target%22%3A%5B%22Google%22%2C%22Yandex%22%5D%2C%22maps%22%3A%5B%22Yandex%22%5D%7D",
+            "domain": "fix-price.by",
+            "path": "/",
+            "expires": 1811180660.06386,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_gid",
+            "value": "GA1.2.1292705483.1780076661",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1780163132,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_ym_uid",
+            "value": "1780076661728210725",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1811612661,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "_ym_d",
+            "value": "1780076661",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1811612661,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "_ym_isad",
+            "value": "2",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1780148661,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "_ym_visorc",
+            "value": "w",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1780078532,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "is-logged",
+            "value": "1",
+            "domain": "fix-price.by",
+            "path": "/",
+            "expires": 1811180733.611579,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_ga_6FXN7L58NE",
+            "value": "GS2.1.s1780076661$o1$g1$t1780076732$j60$l0$h0",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1814636732.352759,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_ga",
+            "value": "GA1.2.1897590329.1780076661",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1814636732.529113,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_gat",
+            "value": "1",
+            "domain": ".fix-price.by",
+            "path": "/",
+            "expires": 1780076793,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        }
+    ],
+    "local_storage": {
+        "_ym_synced": "{}",
+        "_ym_retryReqs": "{}",
+        "cache-client:$api.communication.getProfileCommunication_profile/notifications_RElnU2RlV0cxalZyZ1crSU1oOVhzdz09OjpwUEtaMzFPRnZPbGNwbGh2bE4yaXFRPT0=:2b2dba91b448f0cefa753dcb7fb1577a_ru": "{\"data\":{\"description\":\"<p><strong>Обратите внимание: С 15.06.26 СМС о статусе заказа отправляться не будут. Отследить заказ можно: </strong></p>\\n\\n<p>в разделе &laquo;<a href=\\\"https://fix-price.by/profile/notifications\\\">Уведомления</a>&raquo;;</p>\\n\\n<p>через email-сообщения на почте, указанной в настройках личных данных.</p>\",\"activeFrom\":\"2026-05-05 00:00\",\"activeTo\":\"2026-06-14 23:59\"},\"expiresAt\":1780080302433}",
+        "favorites": "[]",
+        "cache-client:$api2.stories.getList_RElnU2RlV0cxalZyZ1crSU1oOVhzdz09OjpwUEtaMzFPRnZPbGNwbGh2bE4yaXFRPT0=:2b2dba91b448f0cefa753dcb7fb1577a_true": "{\"data\":[{\"id\":469,\"title\":\"Все для лета\",\"imageUrl\":\"https://img.fix-price.by/_marketplace/story/efcdc42557d23a49d0bf9fde788aec0ee5afd924.png\",\"imageText\":\"Все для лета\",\"type\":\"functional\",\"isViewed\":false,\"prev\":null,\"next\":null,\"index\":0},{\"id\":468,\"title\":\"Коллекция расчесок\",\"imageUrl\":\"https://img.fix-price.by/_marketplace/story/77acf6d6f17c82d604cb0ce1a8f217af274a7aac.png\",\"imageText\":\"\",\"type\":\"promo\",\"isViewed\":false,\"prev\":null,\"next\":null,\"index\":0},{\"id\":467,\"title\":\"Коллекция солнцезащитных очков\",\"imageUrl\":\"https://img.fix-price.by/_marketplace/story/61c0d1f364a3eb726d2e499fa38f50ca1e1d5ba7.png\",\"imageText\":\"Коллекция солнцезащитных очков\",\"type\":\"functional\",\"isViewed\":false,\"prev\":null,\"next\":null,\"index\":0},{\"id\":466,\"title\":\"Сад и огород\",\"imageUrl\":\"https://img.fix-price.by/_marketplace/story/c8f93a99f9259a80a1e814c572ca0b626e7e6912.png\",\"imageText\":\"Сад и огород\",\"type\":\"functional\",\"isViewed\":false,\"prev\":null,\"next\":null,\"index\":0},{\"id\":465,\"title\":\"Сделано в Беларуси\",\"imageUrl\":\"https://img.fix-price.by/_marketplace/story/7dc8c50eac37dd55b6ac211bccf0dc7514892510.png\",\"imageText\":\"Сделано в Беларуси\",\"type\":\"functional\",\"isViewed\":false,\"prev\":null,\"next\":null,\"index\":0},{\"id\":428,\"title\":\"По приколу\",\"imageUrl\":\"https://img.fix-price.by/_marketplace/story/a3c96a45432cae826a1d1b5d6075b250ec4049b2.png\",\"imageText\":\"По приколу\",\"type\":\"functional\",\"isViewed\":false,\"prev\":null,\"next\":null,\"index\":0},{\"id\":413,\"title\":\"Сейчас покупают\",\"imageUrl\":\"https://img.fix-price.by/_marketplace/story/dcfdca53d10fffcd3fe6f3022dc5f8117c63cd31.png\",\"imageText\":\"Актуальные 1-48.2025\",\"type\":\"functional\",\"isViewed\":false,\"prev\":null,\"next\":null,\"index\":0},{\"id\":412,\"title\":\"Новинки\",\"imageUrl\":\"https://img.fix-price.by/_marketplace/story/c1155a7ca9bb76be3e29a24fa381a332d9399810.png\",\"imageText\":\"Новинки 1-48.2025\",\"type\":\"functional\",\"isViewed\":false,\"prev\":null,\"next\":null,\"index\":0}],\"expiresAt\":1780080286503}",
+        "_ym_wv2rf:88013302:0": "1",
+        "_ym_uid": "\"1780076661728210725\"",
+        "yandex-maps-api-keys": "{\"apiKey\":\"2187b1a7-7fdb-4d2d-8d9f-bf9b24bf486d\",\"geosuggestApiKey\":\"d74f353f-bda1-499b-a259-4d8e7c6ebb34\"}",
+        "_ym88013302_lastHit": "1780076683851",
+        "_ym88013302:0_reqNum": "20",
+        "_ym88013302_lsid": "1392023142761"
+    }
+}
