@@ -1,2 +1,3 @@
 accounts/*
 app_settings.json
+__pycache__/
